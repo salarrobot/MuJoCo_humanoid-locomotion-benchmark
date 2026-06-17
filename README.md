@@ -1,2 +1,2 @@
 # MuJoCo_humanoid-locomotion-benchmark
-Benchmarking PPO, TRPO, and A3C for humanoid locomotion in MuJoCo. Includes training pipelines, evaluation metrics, visualizations, demonstration videos, and a comprehensive comparison of reinforcement learning algorithms for stable walking behavior.
+A research-oriented reinforcement learning benchmark for humanoid locomotion in MuJoCo. This project compares PPO, TRPO, and A3C on the Gymnasium Humanoid environment, evaluating walking stability, locomotion efficiency, training performance, convergence behavior, and overall policy quality through extensive experiments, visualizations, and demonstrations.
